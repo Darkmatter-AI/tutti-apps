@@ -3,9 +3,9 @@
   "firstSignIn": null,
   "tools": null,
   "toolsHash": null,
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-01",
   "failures": 0,
-  "signInHost": "admin.typeform.com",
+  "signInHost": "api.typeform.com",
   "registers": true,
   "renews": true,
   "metadataHash": "sha256:6a648016f27e6acf4680e7c8b6e067cd39ae9d39a017a478036ad2a3d1f6635f",
@@ -22,5 +22,6 @@
       "The sign-in host admin.typeform.com is also a subdomain of typeform.com, so sign-ins stay within the company's own domain.",
       "The name, category and description (Typeform, forms) match what the company does and are not misleading."
     ]
-  }
+  },
+  "changedOn": "2026-12-01"
 }
