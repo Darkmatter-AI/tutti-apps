@@ -3,9 +3,9 @@
   "firstSignIn": null,
   "tools": null,
   "toolsHash": null,
-  "lastChecked": "2026-12-08",
+  "lastChecked": "2026-12-09",
   "failures": 0,
-  "signInHost": "mcp.pandadoc.com",
+  "signInHost": "app.pandadoc.com",
   "registers": true,
   "renews": true,
   "metadataHash": "sha256:70352fefc11b2af3423a8f3f312eec6ee9da8d2f62cfcebbc74f5f939441a037",
@@ -22,5 +22,6 @@
       "PandaDoc's own documentation lists https mcp.pandadoc.com v1 mcp as its official global MCP endpoint.",
       "The sign-in host is the same mcp.pandadoc.com host, so no third party handles sign-in, and the name and description (documents to sign) fit PandaDoc."
     ]
-  }
+  },
+  "changedOn": "2026-12-09"
 }
