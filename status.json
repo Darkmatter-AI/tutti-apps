@@ -1,12 +1,11 @@
 {
-  "date": "2026-12-14",
-  "run": "https://github.com/Darkmatter-AI/tutti-apps/actions/runs/49370346334",
+  "date": "2026-12-15",
+  "run": "https://github.com/Darkmatter-AI/tutti-apps/actions/runs/49670279154",
   "counts": {
     "drafted": 11,
     "not-tried": 18,
     "listed": 2,
-    "changed": 2,
-    "doubted": 1
+    "changed": 3
   },
   "steps": {
     "check": "success",
@@ -15,5 +14,5 @@
   },
   "drafts": [],
   "queued": 36,
-  "alert": "PandaDoc's sign-in server changed, so it needs a look before it's listed again. The second agent doubts Ramp: The entry's server address is ramp-mcp-remote.ramp.com, but the independent search names https mcp.ramp.com mcp as Ramp's official remote MCP server, so the two don't match. Typeform's sign-in server changed, so it needs a look before it's listed again."
+  "alert": "PandaDoc's sign-in server changed, so it needs a look before it's listed again. Ramp's sign-in server changed, so it needs a look before it's listed again. Typeform's sign-in server changed, so it needs a look before it's listed again."
 }
